@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "userId": 1,
+    "title": "Vraag over factuur",
+    "body": "Mijn factuur lijkt niet te kloppen. Kunnen jullie dit nakijken?"
+  },
+  {
+    "id": 102,
+    "userId": 1,
+    "title": "Vraag over bestelling",
+    "body": "Wanneer kan ik de levering verwachten?"
+  },
+  {
+    "id": 103,
+    "userId": 2,
+    "title": "Twee vragen",
+    "body": "Ik heb een vraag over de factuur en over de levering."
+  },
+  {
+    "id": 104,
+    "userId": 2,
+    "title": "Openingsuren",
+    "body": "Zijn jullie op zaterdag open?"
+  },
+  {
+    "id": 105,
+    "userId": 3,
+    "title": "Betaling",
+    "body": "  FACTUUR nog niet ontvangen.  "
+  },
+  {
+    "id": 106,
+    "userId": 3,
+    "title": "Planning",
+    "body": 42
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "python": "Python 3.14.10",
+  "pip_check": "No broken requirements found.",
+  "installed": [
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "idna==3.22",
+    "requests==2.34.2",
+    "urllib3==2.8.0"
+  ],
+  "cases": [
+    {
+      "name": "Import",
+      "command": ".venv/bin/python -c \"import main\"",
+      "exit": 0,
+      "environment": "P04_MODE=invalid",
+      "stdout": "empty",
+      "exports": []
+    },
+    {
+      "name": "Invalid mode",
+      "command": ".venv/bin/python main.py bad_mode",
+      "exit": 2,
+      "environment": "P04_MODE=invalid",
+      "exports": []
+    },
+    {
+      "name": "Offline baseline",
+      "command": ".venv/bin/python main.py offline_baseline",
+      "exit": 0,
+      "source": "offline",
+      "counts": {
+        "factuur": 2,
+        "levering": 2,
+        "handmatig": 1,
+        "overig": 1
+      },
+      "records": 6,
+      "exports": [
+        "offline_baseline.json",
+        "offline_baseline.md",
+        "offline_baseline_raw.txt"
+      ]
+    },
+    {
+      "name": "Reject existing name",
+      "command": ".venv/bin/python main.py offline offline_baseline",
+      "exit": 2,
+      "existing_exports": "byte-identical",
+      "exports": []
+    },
+    {
+      "name": "Contract failure",
+      "command": ".venv/bin/python main.py offline bad_contract --input input-contractfout.json",
+      "exit": 1,
+      "error": "CONTRACT_SHAPE",
+      "exports": [
+        "bad_contract.json",
+        "bad_contract_raw.txt"
+      ],
+      "existing_exports": "byte-identical"
+    },
+    {
+      "name": "Missing input",
+      "command": ".venv/bin/python main.py offline missing_file --input missing.json",
+      "exit": 1,
+      "error": "FILE_NOT_FOUND",
+      "exports": [
+        "missing_file.json"
+      ]
+    },
+    {
+      "name": "Live filtered GET",
+      "command": ".venv/bin/python main.py live live_filtered",
+      "exit": 0,
+      "status": 200,
+      "records": 10,
+      "userIds": [
+        1
+      ],
+      "source": "live",
+      "counts": {
+        "overig": 10
+      },
+      "exports": [
+        "live_filtered.json",
+        "live_filtered.md",
+        "live_filtered_raw.txt"
+      ]
+    },
+    {
+      "name": "Live 404",
+      "command": ".venv/bin/python main.py live live_missing --endpoint /posts/225",
+      "exit": 1,
+      "status": 404,
+      "error": "STATUS_404",
+      "source": "live",
+      "exports": [
+        "live_missing.json",
+        "live_missing_raw.txt"
+      ],
+      "existing_exports": "byte-identical"
+    }
+  ],
+  "verified_by": "Codex",
+  "verification_date": "2026-12-11"
+}

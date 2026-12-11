@@ -41,6 +41,7 @@ Completed evidence, reviewed drafts and planned scope are labelled separately.
 - [Data quality cases and Data readiness review v0.1](./02-data-sql-api/data-quality-cases.md) — completed exercise evidence
 - [P02 — LLM Benchmark v0.1](./01-foundations/p02-llm-benchmark/) — benchmark protocol and scored demonstration
 - [P04 — HTTP API collection v0.1](./02-data-sql-api/p04-api-collection/) — Block 5 gate 9/10; saved requests, failure cases, portable collection and verification
+- [P04 — Python briefing client v0.1](./02-data-sql-api/p04-python-client/) — Block 6 learning artifact with offline validation, live test API checks and reproducible evidence.
 
 ## Skills being developed
 
@@ -69,5 +70,5 @@ Completed evidence, reviewed drafts and planned scope are labelled separately.
 - Block 3: authorised, earliest study day 18 September 2026; daily scope pending practical scheduling
 - Block 4: P02 protocol, scored demonstration and live pilot published. Full controlled comparisons pending.
 - Block 5: formally closed; HTTP/JSON/Postman learning gate passed, 9/10; [technical learning snapshot](./docs/block-05-http-json-postman.md) and P04 evidence published.
-- Block 6: Python-lite design and exercises prepared; learner execution and evidence remain pending.
+- Block 6: study block closed on 11 December 2026; the AI-assisted [Python briefing client](./02-data-sql-api/p04-python-client/) and independent Codex verification are published as learning evidence.
 - Blocks 7 onward: planned only
