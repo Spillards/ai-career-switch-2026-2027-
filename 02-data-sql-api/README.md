@@ -13,6 +13,7 @@ These artefacts demonstrate data inspection and readiness reasoning. They do not
 ## API learning evidence
 
 - [P04 — HTTP API collection v0.1](./p04-api-collection/) — detail/filter/create requests, status/shape/content assertions, controlled failures and a documented portability review. Block 5 learning gate: 9/10.
+- [P04 — Python briefing client v0.1](./p04-python-client/) — local validation, live JSONPlaceholder checks, rule-based triage and a verified replay.
 
 ## Planned scope
 
